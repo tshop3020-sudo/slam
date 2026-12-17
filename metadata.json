@@ -1,0 +1,6 @@
+{
+  "name": "SIAM CHRONICLES: ดวลเดือดข้ามกาลเวลา",
+  "description": "เกม Action RPG Turn-Based Battle สไตล์ Pixel Art HD ต่อสู้กับจอมทัพทั้ง 4 ยุคประวัติศาสตร์ไทย พร้อมระบบ Quiz Ultimate ท่าไม้ตายคริติคอล x2",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
